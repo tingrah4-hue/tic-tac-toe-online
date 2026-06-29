@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>XO Online Game</title>
+
+<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎮 Tic Tac Toe Online</h1>
+
+<div class="panel">
+
+<input id="roomInput" placeholder="Enter Room ID" />
+
+<button id="createBtn">Create Room</button>
+<button id="joinBtn">Join Room</button>
+
+</div>
+
+<h2 id="status">Waiting...</h2>
+
+<div class="board" id="board">
+
+<div class="cell" data-i="0"></div>
+<div class="cell" data-i="1"></div>
+<div class="cell" data-i="2"></div>
+
+<div class="cell" data-i="3"></div>
+<div class="cell" data-i="4"></div>
+<div class="cell" data-i="5"></div>
+
+<div class="cell" data-i="6"></div>
+<div class="cell" data-i="7"></div>
+<div class="cell" data-i="8"></div>
+
+</div>
+
+<button id="restartBtn">Restart</button>
+
+</div>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
